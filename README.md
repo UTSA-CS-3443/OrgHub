@@ -37,10 +37,9 @@ Built by team **Ctrl Alt Elite** for **UTSA CS 3443** during Fall 2026.
 
 ## Requirements
 
-* **JDK 21 or newer** (JDK 21 recommended), because the project uses JavaFX 21
-* **IntelliJ IDEA** for the setup instructions below (running from a terminal with Maven also works)
+* **JDK 17 or newer** (JDK 21 recommended), because the project uses JavaFX 21
+* **IntelliJ IDEA** for the setup instructions below
 * **Internet access** for the first run so Maven can download JavaFX; the app works offline afterward
-* The included **`data` folder**, containing `events.csv`, `members.csv`, and `organizations.csv`, kept in the project root
 * **Git** if cloning the repository; alternatively, download and extract the ZIP from GitHub
 
 ## Getting started in IntelliJ IDEA
